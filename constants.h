@@ -27,6 +27,7 @@ static const QVector<QPair<const QString, const QString>> REALM_PATH_PAIRS = {
     {"Sleepless District", "SLEEPLESS_DISTRICT"},
     {"Springwood", "SPRINGWOOD"},
     {"The Decimated Borgo", "THE_DECIMATED_BORGO"},
+    {"The Subdivisions", "THE_SUBDIVISIONS"},
     {"Withered Isle", "WITHERED_ISLE"},
     {"Yamaoka Estate", "YAMAOKA_ESTATE"}
 };

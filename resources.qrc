@@ -104,4 +104,7 @@
     <qresource prefix="/SLEEPLESS_DISTRICT">
         <file>resources/Callouts/SLEEPLESS_DISTRICT/Tricksters Delusion.png</file>
     </qresource>
+    <qresource prefix="/THE_SUBDIVISIONS">
+        <file>resources/Callouts/THE_SUBDIVISIONS/Hartshorne Mall.png</file>
+    </qresource>
 </RCC>
